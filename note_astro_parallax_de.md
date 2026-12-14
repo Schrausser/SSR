@@ -25,4 +25,4 @@ Die praktische Grenze hängt von einer *akzeptablen* Fehlerspanne ab, wobei die 
 
 - *Radio VLBI* (z.B. *VLBA, Vera*), ~10000–20000+ pc (<ins>~33000–65000+ Lj</ins>). Misst helle *Radio-Maser* auf der anderen Seite der *Milchstraße* (~5–10 μas). 
 
-3. **Jenseits der Parallaxe, ~20000–50000 pc (<ins>~33000–160000 Lj</ins>)**. Für andere Galaxien wechselt man auf *Standardkerzen* (wie *Cepheiden* und *Supernovae vom Typ Ia*), die unter Verwendung von nahen Parallax-Messungen an der *kosmischen Entfernungsleiter* kalibriert wurden.
+3. **Jenseits der Parallaxe, ~20000–50000 pc (<ins>~65000–160000 Lj</ins>)**. Für andere Galaxien wechselt man auf *Standardkerzen* (wie *Cepheiden* und *Supernovae vom Typ Ia*), die unter Verwendung von nahen Parallax-Messungen an der *kosmischen Entfernungsleiter* kalibriert wurden.

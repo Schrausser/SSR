@@ -27,5 +27,5 @@ with increasing measurement uncertainty as *angles shrinks*:
 - *Radio VLBI* (e.g. *VLBA, VERA*), ~10000–20000+ pc (<ins>~33000–65000+ ly</ins>). Measures bright *radio masers* across the far side of the *Milky Way* (~5–10 μas).
 
 
-3. **Beyond parallax, ~20000–50000 pc (<ins>~33000–160000 ly</ins>)**. For other galaxies astronomers switch to *standard candles* (such as *Cepheid variables* and *Type Ia supernovae*) calibrated using nearby parallax measurements on the cosmic distance ladder.
+3. **Beyond parallax, ~20000–50000 pc (<ins>~65000–160000 ly</ins>)**. For other galaxies astronomers switch to *standard candles* (such as *Cepheid variables* and *Type Ia supernovae*) calibrated using nearby parallax measurements on the cosmic distance ladder.
 
