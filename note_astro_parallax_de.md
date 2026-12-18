@@ -27,9 +27,11 @@ Die praktische Grenze hängt von einer *akzeptablen* Fehlerspanne ab, wobei die 
 
 3. **Jenseits der Parallaxe, ~20000–50000 pc (<ins>~65000–160000 Lj</ins>)**. Für andere Galaxien wechselt man auf *Standardkerzen* (wie *Cepheiden* und *Supernovae vom Typ Ia*), die unter Verwendung von nahen Parallax-Messungen an der *kosmischen Entfernungsleiter* kalibriert wurden.
 
-**Abbildung 1**. SSR Bilder.  
+**Abbildung 1**. Tabelle der Distanzwerte mit SSR Bildern.  
+![figure.\label{note_astro_parallax_tab}](note_astro_parallax_tab.jpg)
+
+**Abbildung 2**. SSR Bilder.  
 ![figure.\label{note_astro_parallax}](note_astro_parallax.jpg)
 
-**Abbildung 2**. Tabelle der Distanzwerte mit SSR Bildern.  
-![figure.\label{note_astro_parallax_tab}](note_astro_parallax_tab.jpg)
+
 
