@@ -29,3 +29,9 @@ with increasing measurement uncertainty as *angles shrinks*:
 
 3. **Beyond parallax, ~20000–50000 pc (<ins>~65000–160000 ly</ins>)**. For other galaxies astronomers switch to *standard candles* (such as *Cepheid variables* and *Type Ia supernovae*) calibrated using nearby parallax measurements on the cosmic distance ladder.
 
+**Figure 1**. SSR Images.  
+![figure.\label{note_astro_parallax}](note_astro_parallax.jpg)
+
+**Figure 2**. Table of distances with SSR Images.  
+![figure.\label{note_astro_parallax_tab}](note_astro_parallax_tab.jpg)
+
